@@ -1,5 +1,5 @@
 ---
-title: "Een festival main stage in Vectorworks, volledig gebouwd door AI"
+title: "Gaat de manier waarop we events tekenen veranderen?"
 description: "Met mijn eigen MCP-server liet ik Claude een festival main stage bouwen en animeren in Vectorworks, zonder zelf een klik in het bestand te doen."
 date: "2026-12-01"
 excerpt: "Ik vroeg Claude om een showcase te maken in Vectorworks. Het resultaat: een festival main stage met een filmische camerabeweging, gebouwd via mijn eigen MCP-server."
