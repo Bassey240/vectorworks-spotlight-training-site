@@ -203,6 +203,29 @@ Dus:
 
 ## Video's
 
+### Lokale MP4-video's
+
+Bewaar een MP4 en een bijbehorende posterafbeelding in `public/assets/news/`.
+Gebruik voor lokale video's een native speler rechtstreeks in de Markdown-body:
+
+```html
+<video controls playsinline preload="none" poster="/assets/news/voorbeeld.jpg" aria-label="Beschrijving van de video">
+  <source src="/assets/news/voorbeeld.mp4" type="video/mp4" />
+  <p><a href="/assets/news/voorbeeld.mp4">Bekijk de video als MP4</a>.</p>
+</video>
+```
+
+Geef ook de echte `width` en `height` van de video op. De bestaande prose-styling
+schaalt de speler naar de beschikbare breedte. Gebruik een MP4 met H.264 en de
+index aan het begin van het bestand (`faststart`), zonder autoplay. `preload="none"`
+voorkomt dat het hele videobestand al bij het openen van het artikel wordt geladen.
+Gebruik dezelfde poster als `thumbnail` en `ogImage` voor het nieuwsarchief en
+socials. De artikelrenderer herkent de poster in de body en toont geen dubbele
+hero-afbeelding. Benoem bij een video zonder geluid dat er geen audio is; voeg bij
+gesproken video een ondertitelbestand toe via een `<track>`-element.
+
+### YouTube-video's
+
 Posts kunnen een `video` object hebben.
 
 Belangrijke velden:

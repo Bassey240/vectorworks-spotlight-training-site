@@ -111,6 +111,12 @@ Er zijn twee content collections:
 
 Schema's staan in [src/content.config.ts](src/content.config.ts).
 
+Nieuwsberichten kunnen een lokaal MP4-bestand in de Markdown-body tonen met een
+native `<video controls playsinline preload="none">` en een lokale posterafbeelding.
+Bewaar beide bestanden in `public/assets/news/`. De speler schaalt mee op mobiel,
+start alleen op verzoek en vereist geen externe videodienst. Zie
+[docs/CONTENT_WORKFLOW.md](docs/CONTENT_WORKFLOW.md#videos).
+
 Belangrijke pagina-types:
 
 - `home`

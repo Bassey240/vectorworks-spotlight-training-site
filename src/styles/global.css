@@ -409,6 +409,8 @@ main { min-height: 60vh; }
 .prose h4:first-child { margin-top: 0; }
 
 .prose img { margin: 1em 0; max-width: 100%; }
+.prose video { display: block; width: 100%; height: auto; margin: 1em 0; }
+.prose .post-video { margin: 1.5em 0; }
 .prose > p > img[src*="Stream_Deck"],
 .prose > p > img[src*="Streamdeck"],
 .prose > p > img[src*="Label-Legends"] {
